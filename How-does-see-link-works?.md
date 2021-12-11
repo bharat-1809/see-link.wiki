@@ -2,7 +2,7 @@ See-Link first extracts out the URL from the input text. It uses the first URL i
 
 See-Link gives first priority to the [open-graph](http://ogp.me/) markup followed by [twitter-card](https://developer.twitter.com/en/docs/tweets/optimize-with-cards/overview/markup) markup and other meta tags. Although the priority given to the markups is almost the same all over the package, there are some different approaches for different meta info:
 
-**Image**
+- **Image**
 
 See-Link looks through `og:image`, `twitter:image` markups and if it finds nothing then it looks for a link tag with attribute `rel="image_src"`. However many websites don't have the above markups. In such a case see-link parses images from the page's body.
 
@@ -16,7 +16,7 @@ A Facebook employee [answered](https://qr.ae/pGqFas) the question (in 2010):
 
 See-Link uses the same strategy to filter out the possible results and returns the first image in the list after filtering.
 
-**Theme-Color**
+- **Theme-Color**
 
 This info is present in the meta tag with attribute `name="theme-color"`. The theme-color info can be leveraged by designers to create an awesome preview. Since many sites don't provide the info, See-Link defaults to returning the dominant color of the page if this metadata is not found.
 
